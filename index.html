@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Y-VISION | 광고대행사</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#hero" class="nav__logo">Y-VISION</a>
+            <nav class="nav__menu" id="navMenu">
+                <a href="#about" class="nav__link">About</a>
+                <a href="#services" class="nav__link">Services</a>
+                <a href="#expertise" class="nav__link">Expertise</a>
+                <a href="#contact" class="nav__link">Contact</a>
+            </nav>
+            <button class="nav__hamburger" id="hamburger" aria-label="메뉴 열기">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-menu__nav">
+            <a href="#about" class="mobile-menu__link">About</a>
+            <a href="#services" class="mobile-menu__link">Services</a>
+            <a href="#expertise" class="mobile-menu__link">Expertise</a>
+            <a href="#contact" class="mobile-menu__link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero__content">
+            <p class="hero__slogan" id="heroSlogan">새로운 브랜드 경험을 설계하고 비즈니스의 가능성을 바꿉니다.</p>
+            <div class="hero__scroll-indicator">
+                <span>Scroll</span>
+                <div class="hero__scroll-arrow"></div>
+            </div>
+        </div>
+        <div class="hero__big-text">
+            <h1 class="hero__title" id="heroTitle">Y-VISION</h1>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__left reveal fade-right">
+                    <h2 class="about__heading">About</h2>
+                    <p class="about__sub">We create brand experiences<br>that transform businesses.</p>
+                </div>
+                <div class="about__right reveal fade-left">
+                    <div class="about__label">대표 윤진수</div>
+                    <p class="about__text">
+                        Y-VISION은 브랜드의 본질을 꿰뚫는 전략적 사고와
+                        크리에이티브의 힘으로 비즈니스를 성장시키는 광고대행사입니다.
+                    </p>
+                    <p class="about__text">
+                        광고전략, 마케팅, 프로덕트 매니지먼트, 소비자행동 분석,
+                        브랜드관리, CRM까지 — 비즈니스의 모든 접점을 아우르는
+                        통합 솔루션을 제공합니다.
+                    </p>
+                    <p class="about__text">
+                        Photoshop과 Figma를 활용한 디자인 역량,
+                        그리고 Claude Code를 통한 개발 역량까지 갖추어
+                        기획부터 실행까지 원스톱으로 완성합니다.
+                    </p>
+                    <div class="about__keywords">
+                        <span>광고전략</span>
+                        <span>마케팅</span>
+                        <span>PM</span>
+                        <span>소비자행동</span>
+                        <span>브랜드관리</span>
+                        <span>CRM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="services__heading reveal fade-up">What We Do</h2>
+            <div class="services__list">
+                <div class="services__card reveal fade-up">
+                    <div class="services__card-inner">
+                        <span class="services__number">01</span>
+                        <h3 class="services__name">브랜드 컨설팅</h3>
+                        <p class="services__desc">
+                            브랜드 아이덴티티 정의 · 브랜드 전략 수립 ·
+                            네이밍/BI 개발 · 브랜드 가이드라인 제작
+                        </p>
+                    </div>
+                </div>
+                <div class="services__card reveal fade-up">
+                    <div class="services__card-inner">
+                        <span class="services__number">02</span>
+                        <h3 class="services__name">세일즈 마케팅</h3>
+                        <p class="services__desc">
+                            판매 퍼널 분석 · 전환율 최적화 ·
+                            타겟 고객 재정의 · 판매 전략 재수립
+                        </p>
+                    </div>
+                </div>
+                <div class="services__card reveal fade-up">
+                    <div class="services__card-inner">
+                        <span class="services__number">03</span>
+                        <h3 class="services__name">광고대행</h3>
+                        <p class="services__desc">
+                            광고 성과 분석/진단 · 매체 전략 최적화 ·
+                            크리에이티브 제작 · ROAS 극대화
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise" id="expertise">
+        <div class="expertise__marquee-wrap">
+            <div class="expertise__marquee">
+                <div class="expertise__marquee-track">
+                    <span>광고전략</span><span class="dot">·</span>
+                    <span>브랜드관리</span><span class="dot">·</span>
+                    <span>마케팅</span><span class="dot">·</span>
+                    <span>소비자행동</span><span class="dot">·</span>
+                    <span>CRM</span><span class="dot">·</span>
+                    <span>프로덕트매니저</span><span class="dot">·</span>
+                    <span>디자인</span><span class="dot">·</span>
+                    <span>광고전략</span><span class="dot">·</span>
+                    <span>브랜드관리</span><span class="dot">·</span>
+                    <span>마케팅</span><span class="dot">·</span>
+                    <span>소비자행동</span><span class="dot">·</span>
+                    <span>CRM</span><span class="dot">·</span>
+                    <span>프로덕트매니저</span><span class="dot">·</span>
+                    <span>디자인</span><span class="dot">·</span>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="expertise__grid">
+                <div class="expertise__item reveal fade-up">
+                    <div class="expertise__icon">Ps</div>
+                    <h4>Photoshop</h4>
+                    <p>시각 디자인 & 이미지 편집</p>
+                </div>
+                <div class="expertise__item reveal fade-up">
+                    <div class="expertise__icon">Fg</div>
+                    <h4>Figma</h4>
+                    <p>UI/UX 디자인 & 프로토타이핑</p>
+                </div>
+                <div class="expertise__item reveal fade-up">
+                    <div class="expertise__icon">Cc</div>
+                    <h4>Claude Code</h4>
+                    <p>AI 기반 웹 개발</p>
+                </div>
+                <div class="expertise__item reveal fade-up">
+                    <div class="expertise__icon">Ad</div>
+                    <h4>광고 매체</h4>
+                    <p>Meta · Google · Naver 광고 운영</p>
+                </div>
+                <div class="expertise__item reveal fade-up">
+                    <div class="expertise__icon">An</div>
+                    <h4>데이터 분석</h4>
+                    <p>GA · 광고 성과 분석 · 리포팅</p>
+                </div>
+                <div class="expertise__item reveal fade-up">
+                    <div class="expertise__icon">St</div>
+                    <h4>전략 기획</h4>
+                    <p>브랜드 전략 · 마케팅 기획</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact__content">
+                <h2 class="contact__heading reveal fade-up">Let's Work<br>Together</h2>
+                <div class="contact__info">
+                    <a href="mailto:contact@y-vision.kr" class="contact__link reveal fade-up">contact@y-vision.kr</a>
+                    <a href="tel:+8201012345678" class="contact__link reveal fade-up">010-1234-5678</a>
+                    <p class="contact__address reveal fade-up">서울특별시 강남구 서초동</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <span class="footer__logo">Y-VISION</span>
+                <span class="footer__copy">&copy; 2024 Y-VISION. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

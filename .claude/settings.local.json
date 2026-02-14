@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.innocean.com)",
+      "WebSearch",
+      "WebFetch(domain:www.awwwards.com)",
+      "WebFetch(domain:madewithgsap.com)",
+      "WebFetch(domain:innocean.com)"
+    ]
+  }
+}
